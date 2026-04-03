@@ -1,4 +1,8 @@
 airline_dashboard.db
+airline_dashboard.db-shm
+airline_dashboard.db-wal
 __pycache__/
 *.pyc
 .streamlit/
+.DS_Store
+IMG_3992.HEIC
