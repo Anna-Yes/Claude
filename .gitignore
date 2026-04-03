@@ -1,0 +1,4 @@
+airline_dashboard.db
+__pycache__/
+*.pyc
+.streamlit/
